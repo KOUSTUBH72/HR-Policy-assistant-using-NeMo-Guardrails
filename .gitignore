@@ -1,0 +1,38 @@
+# Secrets (never commit)
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+nemovenv/
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Vector store / caches
+faiss_index/
+*.faiss
+*.pkl
+.cache/
+fastembed_cache/
+
+# Logs
+*.log
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

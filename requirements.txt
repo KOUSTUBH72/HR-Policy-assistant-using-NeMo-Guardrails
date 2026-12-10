@@ -1,0 +1,10 @@
+nemoguardrails
+fastembed #fastembed is a dependency of nemoguardrail
+#To use AI Agent need the following libraries
+langchain
+langchain-core
+langchain-groq
+langchain-community
+langchain-text-splitters 
+faiss-cpu #To make a rag system
+streamlit
