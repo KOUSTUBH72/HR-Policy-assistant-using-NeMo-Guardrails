@@ -301,12 +301,7 @@ If any pattern matches, the response is replaced with a generic message directin
 - Python 3.10–3.12 (3.13+ works, just avoid ChromaDB)
 - A free [Groq API key](https://console.groq.com)
 
-### Install
 
-```bash
-# Clone
-git clone https://github.com/divesh-sse/nemo-guardrails-with-rag.git
-cd nemo-guardrails-with-rag
 
 # Create a virtual environment
 python -m venv venv
@@ -413,3 +408,4 @@ For blocked messages only stages ① and ④ run, saving the RAG + generation co
 ## License
 
 MIT — free to use, modify, and deploy.
+"# HR-Policy-assistant-using-NeMo-Guardrails" 
